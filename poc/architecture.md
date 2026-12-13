@@ -76,7 +76,7 @@ The handler is gated on `is_time_sync`. Without a clock, a timestamp is meaningl
 
 | Field | Set by | Notes |
 |---|---|---|
-| `id` | `on_sign_in` | `STATION_ID` plus `time.time_ns()`. Nanoseconds, so two sign-ins cannot collide. |
+| `id` | `on_sign_in` | `STATION_ID` plus `time.time()` |
 | `signed_in_time` | `on_sign_in` | |
 | `signed_out_time` | `on_sign_out` | |
 | `tutor` | `on_ack_help` | `card_reader.read()` |
